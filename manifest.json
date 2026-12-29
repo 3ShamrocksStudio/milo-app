@@ -1,15 +1,16 @@
 {
-  "name": "Milo — Milo grows with you",
+  "name": "Milo, a playful way to learn Hebrew",
   "short_name": "Milo",
-  "description": "A gentle, dog-hearted emotional-support companion that grows with you while you practice real calm-and-coping skills and talk things through. By 3Shamrocks Studio. Private and on-device.",
+  "description": "Milo is a playful way to learn Hebrew. A concept in development by 3Shamrocks Studio.",
   "start_url": "./index.html",
   "scope": "./",
-  "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#E9F3EE",
-  "theme_color": "#E2673C",
+  "display": "browser",
+  "background_color": "#1A033D",
+  "theme_color": "#1A033D",
   "lang": "en",
-  "categories": ["health", "lifestyle", "education"],
+  "categories": [
+    "education"
+  ],
   "icons": [
     {
       "src": "icon.svg",

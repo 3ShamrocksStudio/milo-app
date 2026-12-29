@@ -1,0 +1,8 @@
+# The earlier prototype's notes stay in the repository and are not served on the site.
+exclude:
+  - README.md
+  - CONCEPT.md
+  - BRAND.md
+  - AUDIT.md
+  - TEST.md
+  - support-animal-research.md
