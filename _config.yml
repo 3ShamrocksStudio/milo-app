@@ -1,5 +1,7 @@
 # The earlier prototype's notes stay in the repository and are not served on the site.
 exclude:
+  - art
+  - icon.svg
   - README.md
   - CONCEPT.md
   - BRAND.md
